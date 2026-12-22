@@ -39,6 +39,26 @@ th, td { text-align: left; vertical-align: top; padding: 10px 8px; border-bottom
 th { width: 30%; color: var(--ink); }
 tr:last-child td, tr:last-child th { border-bottom: none; }
 ol.steps li { margin: 4px 0; }
+ul.say { margin: 0; padding: 0; list-style: none; }
+ul.say li { margin: 8px 0; padding: 10px 14px; border-radius: 14px; background: #f1ece3; color: var(--ink); }
+code { font-family: inherit; font-weight: 600; color: var(--ink); word-break: break-all; }
+.address { padding: 16px 20px; }
+.address span { display: block; margin-bottom: 4px; color: var(--muted); font-size: 14px; }
+.address code { font-size: 15px; user-select: all; }
+.address button {
+  display: block;
+  min-height: 44px;
+  margin-top: 12px;
+  padding: 0 18px;
+  border: 0;
+  border-radius: 22px;
+  background: var(--ink);
+  color: #ffffff;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
 .links a {
   display: block;
   padding: 14px 0;
